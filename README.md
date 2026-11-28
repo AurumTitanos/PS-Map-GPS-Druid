@@ -6,7 +6,7 @@ A compact, lightly frosted map with destination search, Polestar navigation and 
 
 ## Install
 
-Download the **[ready-to-install ZIP](https://github.com/AurumTitanos/PS-Map-GPS-Druid/releases/download/v0.1.10-share.1/PS-Map-GPS-Druid-0.1.10-share.1.zip)** from the [release page](https://github.com/AurumTitanos/PS-Map-GPS-Druid/releases/tag/v0.1.10-share.1). The release includes a SHA-256 file. This repository and its downloads require access to the private repository.
+Download the **[ready-to-install ZIP](https://github.com/AurumTitanos/PS-Map-GPS-Druid/releases/download/v0.1.10-share.1/PS-Map-GPS-Druid-0.1.10-share.1.zip)** from the [release page](https://github.com/AurumTitanos/PS-Map-GPS-Druid/releases/tag/v0.1.10-share.1). The release includes a SHA-256 file. The repository and release downloads are public; no GitHub account is needed to download the ZIP.
 
 1. Exit WoW completely.
 2. Install the **complete [Polestar 0.4.3.1 release](https://github.com/fitzforge/polestar/releases/tag/v0.4.3.1)** into your game's `Interface/AddOns` folder. Keep all the supplied companion/data folders, including Codex and navigation data. Installing only the `Polestar` folder leaves search and travel data incomplete.

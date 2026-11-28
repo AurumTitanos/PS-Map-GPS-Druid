@@ -96,4 +96,4 @@ Windows PowerShell needs a real Windows run in addition to the Python suite. Che
 
 Ship source, media, licenses, documentation, checksums and tests only. Exclude WTF, SavedVariables, screenshots with character data, cache, logs, account inventories, personal guides, equipment/macro/binding helpers, recovery records and installer backups. The private `Tools/` modules and the old Commands.lua character payload are deliberately absent. Do not restore them from an installed copy during an update.
 
-Repository publication stays private unless explicitly changed by the owner. Do not invite collaborators or send links to friends without a separate instruction.
+The repository is public by the owner's explicit choice. Treat all committed files, history and release assets as public. Review releases for private data before publishing; do not invite collaborators or send messages to others without a separate instruction.
