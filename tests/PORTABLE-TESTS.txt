@@ -1,0 +1,29 @@
+Portable distribution smoke tests
+
+Run python3 tests/run-portable.py from any working directory. Requires Lua 5.1.
+Extract the official Polestar 0.4.3.1 release into tests/vendor, retaining its
+Polestar and Polestar_Codex folders, or set POLESTAR_STOCK_DIR to the Polestar
+addon folder. Codex is found beside it unless POLESTAR_CODEX_DIR is specified.
+The fixture reads the actual package TOC/XML and the stock Polestar 0.4.3.1 TOC/XML.
+Only the packaged, version-matched Nav compatibility file replaces stock code.
+No guide packs, account files, personal macros, or installed addon files are written.
+
+Each scenario runs in a separate Lua process with empty SavedVariables and a
+different level-60 Druid identity, Rowan Ash on Portable Test Realm:
+- Fresh settings, missing optional addons, slash toggles, destination search,
+  shared arrow/map trip, total ETA, guide-progress continuity, stop behavior.
+- Native minimap ownership, original-HUD opt-out restoration, separate input
+  flags/scripts/anchors, native maximum radius and 190/100/35-yard guide scaling.
+- Missing core and missing optional Codex data do not produce Lua callback errors.
+
+Environment overrides:
+POLESTAR_STUB_DIR: optional replacement for the bundled generic test fixtures.
+POLESTAR_STOCK_DIR: unmodified stock Polestar addon directory, containing Polestar.toc.
+POLESTAR_CODEX_DIR: stock Polestar_Codex addon directory.
+LUA: Lua 5.1 executable.
+
+Limits: simulated APIs validate code paths and restoration state. They cannot
+verify client-native blip pixels, enemy-name mouse hit testing, gamepad input,
+actual sound playback, physical monitor scaling, or compatibility with every
+minimap addon. Missing-core loading is intentionally forced by the test; WoW
+normally blocks an addon whose required dependency is absent.

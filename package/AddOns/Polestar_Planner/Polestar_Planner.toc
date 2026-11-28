@@ -1,0 +1,37 @@
+## Interface: 16001
+## Title: PS Map + GPS (Druid)
+## Notes: Compact map replacement, GPS and Track Humanoids radar for Polestar 0.4.3.1.
+## Author: Arms; derived from Polestar and OpenMap contributors
+## X-License: GPL-3.0-only
+## Version: 0.1.10-share.1
+## Category: Quests
+## IconTexture: Interface\AddOns\Polestar_Planner\Media\UI\logo
+## Dependencies: Polestar
+## OptionalDeps: Questie, OpenMap, EllesmereUI, ForeverDungeonScout
+## SavedVariables: PolestarPlannerDB
+
+Bootstrap.lua
+Adapter.lua
+Theme\Theme.xml
+Maps\RouteStrokes.lua
+Maps\Regions.lua
+UI\LiveTerrain.lua
+UI\LiveInstanceMaps.lua
+UI\LiveRegions.lua
+UI\LiveObjectives.lua
+UI\LiveServices.lua
+UI\LiveQuestie.lua
+OpenMap\OpenMap.xml
+UI\LiveOpenMap.lua
+UI\Glass.lua
+UI\TrackingRings.lua
+UI\NativeHUD.lua
+UI\TrackingQuestPins.lua
+UI\NativeTracking.lua
+UI\LiveMap.lua
+UI\LiveCharacter.lua
+UI\LiveDashboard.lua
+UI\LiveMiniMap.lua
+UI\TravelStatus.lua
+Commands.lua
+UI\GPS.lua

@@ -1,0 +1,7 @@
+dist/
+tests/vendor/
+__pycache__/
+*.pyc
+WTF/
+SavedVariables/
+PSMapGPS-Backups/

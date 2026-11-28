@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="POLESTARPLANNER_LIVE" header="POLESTARPLANNER" category="ADDONS">
+        if PolestarPlanner then PolestarPlanner.Bindings.Live() end
+    </Binding>
+    <Binding name="POLESTARPLANNER_MINIMAP">
+        if PolestarPlanner then PolestarPlanner.Bindings.MiniMap() end
+    </Binding>
+</Bindings>

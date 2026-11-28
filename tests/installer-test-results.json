@@ -1,0 +1,29 @@
+{
+  "python_fixture_tests": 20,
+  "passed": 20,
+  "real_game_write_tests": false,
+  "powershell_runtime_available": false,
+  "windows_runtime_tested": false,
+  "actual_payload_manifest_verification": "passed",
+  "coverage": [
+    "fresh install and uninstall",
+    "restore existing companion exactly including hidden files",
+    "already patched core",
+    "reinstall and sequential rollback",
+    "check mode no writes",
+    "version/core/file mismatch rejection",
+    "unlisted and missing file rejection",
+    "path traversal and symlink rejection",
+    "refuse rollback after modified core or companion",
+    "corrupt backup refusal",
+    "simulated core-write failure restoration",
+    "simulated receipt failure restoration",
+    "unrelated addon/account fixture sentinels preserved"
+  ],
+  "actual_payload_addon_files": 1033,
+  "actual_payload_install_and_rollback_fixture": "passed",
+  "extracted_layout_stock_dir_fixture_tests": 20,
+  "source_layout_stock_zip_fixture_tests": 20,
+  "test_script": "tests/test-install.py",
+  "windows_validation": "PowerShell 5.1-compatible source reviewed; no PowerShell runtime available, not executed on Windows."
+}

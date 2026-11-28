@@ -1,0 +1,32 @@
+PS Map + GPS (Druid), community preview 0.1.10-share.1
+
+Derived UI, map and widget code originates in fitzforge/polestar and its
+companion viewer. GPL-3.0-only applies to the companion code; see LICENSE.
+Original copyright and attribution comments are retained. This independent
+companion owns its namespace, preferences, lifecycle and frames. Polestar
+remains a required, separately installed dependency.
+
+Maps/RouteStrokes.lua includes credited Shortest Path Forever code by
+Cillian Berragan, GPL-3.0-or-later, as detailed in that file.
+
+Embedded OpenMap rendering/data originate at commit
+849bac460b6ebcb110ef80fc27a6b08565069c74, mirrored by fitzforge/wowforever-openmap.
+See OpenMap/LICENSE.txt, OpenMap/NOTICE.md and OpenMap/provenance.json.
+Those notices distinguish MIT code from Blizzard Entertainment game artwork.
+The code license does not relicense Blizzard artwork. The renderer is an
+independent instance and does not overwrite a separately installed OpenMap.
+
+Inter font license notices remain under Media/Fonts.
+
+Instance overviews reference client minimap FileDataIDs from build
+1.60.1.70425. Optional interior layouts reference artwork in an independently
+installed ForeverDungeonScout/Media/Maps directory; that addon's notices
+remain applicable. Interior layouts may differ on Forever.
+
+The two GPS voice clips use Microsoft en-GB-SoniaNeural, generated through
+edge-tts 7.3.1 and converted to Ogg Vorbis with FFmpeg. They contain only
+"Navigating to your destination" and "You've arrived". The GPL code license
+does not assert ownership of the voice model or relicense third-party assets.
+
+No character snapshots, personal macros, guide packs or account databases
+are included. All settings are created locally by the receiving installation.

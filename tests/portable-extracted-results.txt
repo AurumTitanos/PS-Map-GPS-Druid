@@ -1,0 +1,14 @@
+Scenario: fresh
+Exit: 0
+PASS: actual package TOC/XML, fresh Rowan Ash profile, stock 0.4.3.1, map/GPS toggles, no private guide/tool dependency
+PASS: stock travel-hub/dungeon search, native arrow/map shared trip, version-matched guide-progress guard, final ETA and stop
+PASS: maximum-range native radar, click-through hover flags, calibrated 190/100/35 guides, complete minimap opt-out restoration, tracking on/off ownership
+
+Scenario: missing-core
+Exit: 0
+PASS: missing Polestar dependency fails gracefully without account state or callback errors
+
+Scenario: missing-codex
+Exit: 0
+PASS: actual package TOC/XML, fresh Rowan Ash profile, stock 0.4.3.1, map/GPS toggles, no private guide/tool dependency
+PASS: missing optional Codex/search data is handled without callback errors

@@ -1,0 +1,12 @@
+--- a/Polestar/Nav/Nav.lua
++++ b/Polestar/Nav/Nav.lua
+@@ -1089,6 +1089,9 @@
+ end)
+ 
+ local function stepMoved()
++	-- Standalone GPS destinations survive automatic guide progress during travel.
++	-- Explicit target changes, Stop and arrival retain their normal behavior.
++	if override and override.plannerGPS then return end
+ 	if override == nil and not dismissed then return end
+ 	override, dismissed = nil, false
+ 	if pendingStep then return end

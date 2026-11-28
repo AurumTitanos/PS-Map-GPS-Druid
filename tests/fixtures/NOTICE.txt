@@ -1,0 +1,15 @@
+Generic Polestar test-client fixtures
+
+Copyright (c) 2026 The Polestar authors.
+Licensed under GNU GPL version 3; see LICENSE-Polestar.txt.
+
+Unmodified upstream files from the Polestar source snapshot e5d83ea:
+https://github.com/fitzforge/polestar/tree/e5d83ea/tests/lua
+
+These simulate the WoW client for Lua regression tests. They contain sample
+world data only and do not load character account or SavedVariables files.
+
+SHA-256:
+19ccf7779f3eb4f7d026f0b56b1350bc26e2d6e190b53b5ae23ef54424699dca  wow_stub.lua
+0e90297a5c7ccaa3cef72097e93080cdcdedba3a76a0b5187b76db369a7a77a1  stub_world.lua
+a789ab72bba9388d484a52532052b9c41c0b790837b3a45f97af7b72cc07ebda  stub_ui.lua
